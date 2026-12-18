@@ -2,62 +2,21 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 10,
-    "generatedAt": "2026-08-19T05:58:15.472Z",
+    "manifestVersion": 11,
+    "generatedAt": "2026-12-18T08:50:05.348Z",
     "campaigns": [
       {
         "campaignId": "launch-open-2026",
-        "title": "Hoşgeldin!",
-        "code": "UYANIS2026",
-        "startsAt": "2026-08-01T00:00:00+03:00",
-        "expiresAt": "2027-01-01T00:00:00+03:00",
+        "title": "Sizlerle Büyüyoruz!",
+        "code": "AOFW-7M9M-RTQD",
+        "startsAt": "2026-12-18T09:10:00.000Z",
+        "expiresAt": "2027-01-18T09:10:00.000Z",
         "rewards": [
           {
-            "type": "equipment",
-            "itemId": 201,
-            "qualityId": 2,
-            "plusLevel": 6,
-            "amount": 1
-          },
-          {
-            "type": "equipment",
-            "itemId": 101,
-            "qualityId": 2,
-            "plusLevel": 6,
-            "amount": 1
-          },
-          {
-            "type": "equipment",
-            "itemId": 601,
-            "qualityId": 2,
-            "plusLevel": 6,
-            "amount": 1
-          },
-          {
-            "type": "equipment",
-            "itemId": 301,
-            "qualityId": 2,
-            "plusLevel": 6,
-            "amount": 1
-          },
-          {
-            "type": "equipment",
-            "itemId": 401,
-            "qualityId": 2,
-            "plusLevel": 6,
-            "amount": 1
-          },
-          {
-            "type": "equipment",
-            "itemId": 501,
-            "qualityId": 2,
-            "plusLevel": 6,
-            "amount": 1
-          },
-          {
-            "type": "currency",
-            "currencyId": "silver",
-            "amount": 1500
+            "type": "shop_item",
+            "shopType": "special",
+            "subtype": 5,
+            "amount": 10
           },
           {
             "type": "resource",
@@ -68,19 +27,23 @@
             "type": "resource",
             "resourceId": "orb",
             "amount": 10
+          },
+          {
+            "type": "material",
+            "materialId": "soul_core",
+            "amount": 30
+          },
+          {
+            "type": "shop_item",
+            "shopType": "special",
+            "subtype": 2,
+            "amount": 5
           }
         ],
         "campaignLabel": "A",
-        "notices": [
-          {
-            "noteId": "A3",
-            "title": "Açılış Hediyesi hazır!",
-            "content": "+.#0bd0af+Oyunumuzun ilk açılış dönemi olması nedeniyle siz oyuncularımıza ilk promosyon kodumuzu hazırladık. İçerisindeki eşyalar ile ilk bölgelerde rahat ve hızlıca ilerleyebileceksiniz.+.white+\n\n**+.#e1ff00+Promosyon Kodu:+.white+ +.#00fa11++.GL+UYANIS2026+..GL++.white+**\n\n+.#0bd0af+Kullanabilmek için XP Bar'ın sağ altındaki menü butonuna tıklayıp \"Promosyon Kodu\" alanına OPEN2026 yazmanız yeterli.\nÖdüller için posta kutunuzu kontrol etmeyi unutmayın!+.white+"
-          }
-        ],
-        "codeHash": "d31b1ee814ecc5c5de09f42823a7585fb26dbff74b4014eea3aa813fc112d1fe"
+        "codeHash": "d856c4edf3e22e9e2f1afd1136646c0af2fe6e69892bb0366adadfa4d3b37e7f"
       }
     ]
   },
-  "signature": "qvCmvqZBdg8N3DjpD9iiMfkHdTF2HqlGsGzG6mWiJO5oosTa7XIViT2LWl1GHH+2aH1fKYU/BG4OsOv8Yfidpw=="
+  "signature": "jkdHpafgtMh0Ugg1VrHeidCoRo2UivdUZyaHhRf3HNZTi6mn13+8xrsPTSi43Rm0zYORFLG2BzZDa0H6ojlhIw=="
 }
