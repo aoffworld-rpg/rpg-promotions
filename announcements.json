@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 5,
-    "generatedAt": "2026-12-18T23:15:34.735Z",
+    "manifestVersion": 6,
+    "generatedAt": "2026-12-18T23:41:11.218Z",
     "updateNotes": [
       {
         "id": "gn_02",
-        "version": "1.1.156",
-        "publishedAt": "2026-12-18T23:15:34.735Z",
+        "version": "1.1.157",
+        "publishedAt": "2026-12-18T23:41:11.218Z",
         "title_tr": "+.#32cd32+Güncelleme Notları+.white+",
         "content_tr": "+.#ffa500+- Güncelleme ve Duyuru paneli eklendi. Artık Güncellemeleri ve Duyuruları okumak daha kolay.+.white+\n- Yeni Promosyon Sistemi aktif edildi. Promosyon ödüllerini artık doğrudan panelden takip edebilirsiniz. (Yakında yeni promosyon kodları gönderilecek)\n+.#ffa500+- Güncelleme ve Duyuru notları artık \"Online\". Artık oyun ile ilgili gelişmeleri oyun güncellendikçe değil, internete bağlı olduğunuz sürece aktif olarak görebileceksiniz.+.white+\n- HP Bar bugu giderildi. Artık her düşman öldürdüğünüzde HP Bar ve butonların yeri karışmıyor.\n+.#ffa500+- Eşyalara basılı beklediğinizde açılan menü güncellendi. Artık \"Kilitli değilse\" parçalanabilir ekipmanlar için \"Parçala\" butonu çıkıyor.+.white+\n- Çeşitli oynanış hataları düzeltildi.",
         "title_en": "Update Notes",
@@ -61,5 +61,5 @@
       }
     ]
   },
-  "signature": "j3BbAU5Q8vcovRflv4kKLZN1/yHpmKH0wpQXqxGE98TmUZx0BE0Bsyro77Trl+vBr9w5vHyhDiKnzI3llDVvjA=="
+  "signature": "3o1nv9ZOTUqTuXBdLWtbGi74J4dqY6iBOZhkGInNfidSb0pLs1hapOFKXy6kZznEY9M6wSjbrdN0pWVo4wr/oA=="
 }
