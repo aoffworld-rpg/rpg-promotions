@@ -2,20 +2,29 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 2,
-    "generatedAt": "2026-12-18T08:24:20.916Z",
+    "manifestVersion": 4,
+    "generatedAt": "2026-12-18T23:11:59.433Z",
     "updateNotes": [
       {
         "id": "gn_02",
-        "version": "1.1.154",
-        "publishedAt": "2026-12-18T08:24:20.916Z",
-        "title_tr": "Güncelleme Notları v.1.1.155",
-        "content_tr": "**- Güncelleme ve Duyuru paneli eklendi. Artık Güncellemeleri ve Duyuruları okumak daha kolay.**\n**- Yeni Promosyon Sistemi aktif edildi. Promosyon ödüllerini artık doğrudan panelden takip edebilirsiniz. (Yakında yeni promosyon kodları gönderilecek)**\n- Güncelleme ve Duyuru notları artık \"Online\". Artık oyun ile ilgili gelişmeleri oyun güncellendikçe değil, internete bağlı olduğunuz sürece aktif olarak görebileceksiniz.\n**- HP Bar bugu giderildi. Artık her düşman öldürdüğünüzde HP Bar ve butonların yeri karışmıyor.**\n**- Eşyalara basılı beklediğinizde açılan menü güncellendi. Artık \"Kilitli değilse\" parçalanabilir ekipmanlar için \"Parçala\" butonu çıkıyor.**\n**- Çeşitli oynanış hataları düzeltildi.**",
+        "version": "1.1.156",
+        "publishedAt": "2026-12-18T23:11:59.433Z",
+        "title_tr": "+.#32cd32+Güncelleme Notları v.1.1.156+.white+",
+        "content_tr": "+.#f0f0f0++.#ffa500+- Güncelleme ve Duyuru paneli eklendi. Artık Güncellemeleri ve Duyuruları okumak daha kolay.+.#f0f0f0++.white+\n- Yeni Promosyon Sistemi aktif edildi. Promosyon ödüllerini artık doğrudan panelden takip edebilirsiniz. (Yakında yeni promosyon kodları gönderilecek)\n+.#ffa500+- Güncelleme ve Duyuru notları artık \"Online\". Artık oyun ile ilgili gelişmeleri oyun güncellendikçe değil, internete bağlı olduğunuz sürece aktif olarak görebileceksiniz.+.white+\n- HP Bar bugu giderildi. Artık her düşman öldürdüğünüzde HP Bar ve butonların yeri karışmıyor.\n+.#ffa500+- Eşyalara basılı beklediğinizde açılan menü güncellendi. Artık \"Kilitli değilse\" parçalanabilir ekipmanlar için \"Parçala\" butonu çıkıyor.+.white+\n- Çeşitli oynanış hataları düzeltildi.",
         "title_en": "Update Notes",
         "active": true
       }
     ],
     "announcements": [
+      {
+        "id": "duyuru_02",
+        "title_tr": "+.#0cff00+Promosyon Kodları değişiyor+.white+",
+        "content_tr": "+.#ffa500+Promosyon Kod Sistemi değişiyor. Oyun altyapısı yavaş yavaş online / offline ayrımı olacak şekilde yenileniyor. Bu nedenle promosyon kodları da artık internete bağımlı hale getirildi. Yeni promosyon kodunuzu \"Promosyon\" bölümünden kullanabilirsiniz.+.white+",
+        "pinned": false,
+        "badge": "PROMOSYON",
+        "promoCode": "AOFW-3JG9-8WQT",
+        "active": true
+      },
       {
         "id": "sosyal_01",
         "title_tr": "Bizi Takip Edin",
@@ -52,5 +61,5 @@
       }
     ]
   },
-  "signature": "0nFXuflULUu4JopWc/zWPDtMzJyMo+jRyhBJ7mPNWot8qG/6dPo+WM3Z1tFD1e+insGQ87PaiV4pbSPKaLtDLQ=="
+  "signature": "v735ity5vzs73jvVskDEAuCR2Ismsp4602giOeUsur80F8pUmsV+hOGk6q7UFWWct5wnyxtULRrOv1XMlFKiJg=="
 }
