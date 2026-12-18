@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "keyId": "promo-p256-2026-01",
+  "payload": {
+    "manifestVersion": 2,
+    "generatedAt": "2026-12-18T08:24:20.916Z",
+    "updateNotes": [
+      {
+        "id": "gn_02",
+        "version": "1.1.154",
+        "publishedAt": "2026-12-18T08:24:20.916Z",
+        "title_tr": "Güncelleme Notları v.1.1.155",
+        "content_tr": "**- Güncelleme ve Duyuru paneli eklendi. Artık Güncellemeleri ve Duyuruları okumak daha kolay.**\n**- Yeni Promosyon Sistemi aktif edildi. Promosyon ödüllerini artık doğrudan panelden takip edebilirsiniz. (Yakında yeni promosyon kodları gönderilecek)**\n- Güncelleme ve Duyuru notları artık \"Online\". Artık oyun ile ilgili gelişmeleri oyun güncellendikçe değil, internete bağlı olduğunuz sürece aktif olarak görebileceksiniz.\n**- HP Bar bugu giderildi. Artık her düşman öldürdüğünüzde HP Bar ve butonların yeri karışmıyor.**\n**- Eşyalara basılı beklediğinizde açılan menü güncellendi. Artık \"Kilitli değilse\" parçalanabilir ekipmanlar için \"Parçala\" butonu çıkıyor.**\n**- Çeşitli oynanış hataları düzeltildi.**",
+        "title_en": "Update Notes",
+        "active": true
+      }
+    ],
+    "announcements": [
+      {
+        "id": "sosyal_01",
+        "title_tr": "Bizi Takip Edin",
+        "content_tr": "Sosyal medya üzerinden bizi takip edebilirsiniz.\n\nInstagram'dan bizi takip edebilir, WhatsApp topluluğumuza katılarak bizlerle doğrudan iletişime geçebilir veya web sitemizden oyun hakkında bilgilere erişebilirsiniz.",
+        "title_en": "Follow Us",
+        "content_en": "Follow us on social media!\n\nYou can follow us on Instagram, join our WhatsApp community to communicate directly with us, or visit our website for more information.",
+        "pinned": true,
+        "badge": "TOPLULUK",
+        "links": [
+          {
+            "label": "📷 Instagram",
+            "url": "https://instagram.com/rpgmobil"
+          },
+          {
+            "label": "💬 WhatsApp Topluluğu",
+            "url": "https://chat.whatsapp.com/FsRq0938rTG5p4QvvX6nGi"
+          },
+          {
+            "label": "🌐 Web Sitesi",
+            "url": "https://www.ashesoffallenworld.com"
+          }
+        ],
+        "active": true
+      }
+    ],
+    "oneTimeNotices": [
+      {
+        "id": "launch_notice_01",
+        "title_tr": "+.GL+**+.#0bff00+AÇILIŞ NOTU+.white+**+..GL+",
+        "content_tr": "+.GL+**+.#ffd700+Oyunu denediğiniz için teşekkür ederim!+.white+**+..GL+\n\nBu benim kendi yaptığım ilk mobil oyunum. Hemen herkesin olduğu gibi benim de kendime göre bir hayalim vardı ve bu hayali bu oyun ile gerçekleştirmeyi başardığıma inanıyorum. Birlikte hem oyunda hem sosyal medyada güzel vakit geçireceğimize inancım tam.\n\n- Oyun henüz yeni ve sürekli güncellemeler almaya devam edecek. Oyunun her aşamasını tek tek kendim işleyerek düzenliyorum.\n\n+.#add7e5+Herkese keyifli oyunlar!+.white+\n- **Kraas**",
+        "title_en": "+.GL+**+.#0bff00+LAUNCH NOTE+.white+**+..GL+",
+        "content_en": "+.GL+**+.#ffd700+Thank you for trying out my game!+.white+**+..GL+\n\nThis is my first mobile game developed entirely by myself. Like everyone else, I had a dream, and I believe I achieved it with this game. I truly believe we will have a great time together both in the game and on social media!\n\n- The game is brand new and will continuously receive updates and improvements.\n- Every month, new content and special rewards will be announced via Update Notes!\n- Promo codes and special events will also be provided periodically.\n\n+.#2ecb70+New Promo Code:+.white+ **+.#ffd700+OPEN2026+.white+**\n(Open the three-line menu at the top right, type the code and press Enter)\n\nFeel free to share all your thoughts and feedback with me on our social media channels and Discord server.\n\n+.#add7e5+Have fun playing!+.white+\n- **Kraas**",
+        "active": true
+      }
+    ]
+  },
+  "signature": "0nFXuflULUu4JopWc/zWPDtMzJyMo+jRyhBJ7mPNWot8qG/6dPo+WM3Z1tFD1e+insGQ87PaiV4pbSPKaLtDLQ=="
+}
