@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 7,
-    "generatedAt": "2026-12-19T23:27:31.590Z",
+    "manifestVersion": 8,
+    "generatedAt": "2026-12-24T21:09:37.117Z",
     "updateNotes": [
       {
         "id": "gn_02",
@@ -17,12 +17,11 @@
     ],
     "announcements": [
       {
-        "id": "duyuru_02",
-        "title_tr": "+.#0cff00+Promosyon Kodları değişiyor+.white+",
-        "content_tr": "+.#ffa500+Promosyon Kod Sistemi değişiyor. Oyun altyapısı yavaş yavaş online / offline ayrımı olacak şekilde yenileniyor. Bu nedenle promosyon kodları da artık internete bağımlı hale getirildi. Yeni promosyon kodunuzu \"Promosyon\" bölümünden kullanabilirsiniz.+.white+",
-        "pinned": false,
-        "badge": "PROMOSYON",
-        "promoCode": "AOFW-3JG9-8WQT",
+        "id": "duyuru_03",
+        "title_tr": "+.#0cff00+Oyun Yapısı Yenileniyor!+.white+",
+        "content_tr": "+.#ffa500++.#f0f0f0+Herkese selam dostlar! Yakında oyunumuz baştan sona yenilenecek!+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+1. Savaş mekanikleri değişiyor.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Efsun yetenekleri değişecek.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Kutsanmış Efsunlama yetenekleri değişecek.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Saldırı şekilleri ve yöntemleri değişecek. Artık daha dengeli ve mantıklı bir savaş stili çalışacak.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- İki silah mı, tek silah mı? Artık dezavantaja takılmadan taktiksel seçimler yapabilecek ve eşitlikçi savaşlar gerçekleştirebileceksiniz.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+2. Silah Ustalığı yetenekleri değişiyor.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Karmaşık, uzun açıklamalı ve çok detaylı yetenekler yerine artık daha basit ve anlaşılır, kullanması kolay yetenekler geliyor.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Yetenek seviyeleri daraltıldı. Artık her yetenek kategorisinde en fazla 10 seviye geliştirebilirsiniz.+.#ffa500++.white+",
+        "pinned": true,
+        "badge": "GÜNCELLEME",
         "active": true
       },
       {
@@ -61,5 +60,5 @@
       }
     ]
   },
-  "signature": "kaiOdfzzZEh4MOFrGeKT8Fhkc1Mo7zCEF44Kqd7vkQIL5j+IP2kMc1SYLUt+WSks3ShTF5o7saYRDcQ8gy0Bvg=="
+  "signature": "umtQj+FJAinJvrAaJEyGJiNfYwotjfQVgL6kzVqmNwbbklRMkOYZcwklWVdEcdbLXzyeK+CBKwq4qsQ5R3H1ww=="
 }
