@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 8,
-    "generatedAt": "2026-12-24T21:09:37.117Z",
+    "manifestVersion": 9,
+    "generatedAt": "2026-12-24T21:13:29.172Z",
     "updateNotes": [
       {
         "id": "gn_02",
@@ -17,9 +17,17 @@
     ],
     "announcements": [
       {
+        "id": "duyuru_04",
+        "title_tr": "+.#0cff00+Yeni Özellikler+.white+",
+        "content_tr": "Oyunun ilerleyen safhalarında oyunun rutine girmemesi ve kendini tekrarlamaması adına bazı radikal kararlar aldım.\nBu amaçla artık \"Element\" özellikli silah ve zırhları getireceğiz. 41 seviye ve sonrası için oyuncular ekipmanlarını artık Elemental Ekipman'a dönüştürebilecekler.\nYakın zamanda fikirlerinizi görmek ve oyunun geleceğini şekillendirmek adına Elemental Sistemi ile ilgili bir anket oluşturacağım. Kararlarınız, oyunun gelecek planlarını etkileyecek.",
+        "pinned": false,
+        "badge": "GÜNCELLEME",
+        "active": true
+      },
+      {
         "id": "duyuru_03",
         "title_tr": "+.#0cff00+Oyun Yapısı Yenileniyor!+.white+",
-        "content_tr": "+.#ffa500++.#f0f0f0+Herkese selam dostlar! Yakında oyunumuz baştan sona yenilenecek!+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+1. Savaş mekanikleri değişiyor.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Efsun yetenekleri değişecek.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Kutsanmış Efsunlama yetenekleri değişecek.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Saldırı şekilleri ve yöntemleri değişecek. Artık daha dengeli ve mantıklı bir savaş stili çalışacak.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- İki silah mı, tek silah mı? Artık dezavantaja takılmadan taktiksel seçimler yapabilecek ve eşitlikçi savaşlar gerçekleştirebileceksiniz.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+2. Silah Ustalığı yetenekleri değişiyor.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Karmaşık, uzun açıklamalı ve çok detaylı yetenekler yerine artık daha basit ve anlaşılır, kullanması kolay yetenekler geliyor.+.#ffa500++.white+\n+.#ffa500++.#f0f0f0+- Yetenek seviyeleri daraltıldı. Artık her yetenek kategorisinde en fazla 10 seviye geliştirebilirsiniz.+.#ffa500++.white+",
+        "content_tr": "+.#f0f0f0+Herkese selam dostlar! Yakında oyunumuz baştan sona yenilenecek!+.white+\n+.#f0f0f0+1. Savaş mekanikleri değişiyor.+.white+\n+.#f0f0f0+- Efsun yetenekleri değişecek.+.white+\n+.#f0f0f0+- Kutsanmış Efsunlama yetenekleri değişecek.+.white+\n+.#f0f0f0+- Saldırı şekilleri ve yöntemleri değişecek. Artık daha dengeli ve mantıklı bir savaş stili çalışacak.+.white+\n+.#f0f0f0+- İki silah mı, tek silah mı? Artık dezavantaja takılmadan taktiksel seçimler yapabilecek ve eşitlikçi savaşlar gerçekleştirebileceksiniz.+.white+\n+.#f0f0f0+2. Silah Ustalığı yetenekleri değişiyor.+.white+\n+.#f0f0f0+- Karmaşık, uzun açıklamalı ve çok detaylı yetenekler yerine artık daha basit ve anlaşılır, kullanması kolay yetenekler geliyor.+.white+\n+.#f0f0f0+- Yetenek seviyeleri daraltıldı. Artık her yetenek kategorisinde en fazla 10 seviye geliştirebilirsiniz.+.white+",
         "pinned": true,
         "badge": "GÜNCELLEME",
         "active": true
@@ -60,5 +68,5 @@
       }
     ]
   },
-  "signature": "umtQj+FJAinJvrAaJEyGJiNfYwotjfQVgL6kzVqmNwbbklRMkOYZcwklWVdEcdbLXzyeK+CBKwq4qsQ5R3H1ww=="
+  "signature": "cSuXdQ5ruT6PPnOd2Zw2XbDaedx2GwXgOidXvVM+pJIlwgx25cp5hWWHFcYHDkbTopIFWkCZxCllzugpDI3ZCA=="
 }
