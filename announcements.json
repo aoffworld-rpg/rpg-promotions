@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 9,
-    "generatedAt": "2026-12-24T21:13:29.172Z",
+    "manifestVersion": 10,
+    "generatedAt": "2026-12-30T07:52:29.322Z",
     "updateNotes": [
       {
         "id": "gn_02",
@@ -16,6 +16,14 @@
       }
     ],
     "announcements": [
+      {
+        "id": "duyuru_05",
+        "title_tr": "Silah Ustalıkları Yenileniyor!",
+        "content_tr": "Hepinize merhaba dostlar! Yeni bir yıl, yeni bir dönem başlangıcı yapıyoruz. Bu dönem oyunumuzda çok çeşitli hatalarla karşılaştık, beraber çözümler ürettik, birlikte eğlendik. Artık, daha ileriye gitmenin vakti geldi.\nYakında gelecek olan yeni güncelleme ile;\n- Efsunlar\n- Silah Ustalığı Yetenekleri\n- Arayüz\n- Oynanış Kalitesi\n- Silah vuruş hassasiyetleri\n- Hasar mekanikleri\ndeğişecek. Bildiğiniz tasarımlardan ve içeriklerden biraz daha farklı, daha heyecanlı ve eğlenceli bir sürece doğru hızla ilerliyoruz. Artık oyunumuz çok oyunculu bir yapıya doğru evriliyor. Bu süreçte bazı geçiş hataları yaşanabilir. Ayrıca yeteneklerde ve savaş mekaniklerinde çıkabilecek hataları hızlı tespit edebilmek ve yerinde çözüm üretebilmek adına oyuna yakın zamanda bir geribildirim butonu ekleyeceğim.\n\n\nYeni Promosyon Kodu'muz aktif! Silah Ustalığı yeni sürüme geçtiğinde kullanmanızı tavsiye ettiğim bu eşyalar, sizin oyun kalitenizi bir adım ileriye taşıyacak. Yeni Promosyon kodunuzu \"Promosyonlar\" sekmesinden kullanabilirsiniz.",
+        "pinned": false,
+        "badge": "ÖNEMLİ",
+        "active": true
+      },
       {
         "id": "duyuru_04",
         "title_tr": "+.#0cff00+Yeni Özellikler+.white+",
@@ -68,5 +76,5 @@
       }
     ]
   },
-  "signature": "cSuXdQ5ruT6PPnOd2Zw2XbDaedx2GwXgOidXvVM+pJIlwgx25cp5hWWHFcYHDkbTopIFWkCZxCllzugpDI3ZCA=="
+  "signature": "PXQTL6fYLCAW5G/wcv+rO0barVcReVut/5cSQFeRvCb8oUYXKBKb+8Sr+Q27Krna5XCcaGD+SuKpFWHSf3Dk0w=="
 }
