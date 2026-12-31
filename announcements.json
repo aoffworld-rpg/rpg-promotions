@@ -2,16 +2,15 @@
   "schemaVersion": 1,
   "keyId": "promo-p256-2026-01",
   "payload": {
-    "manifestVersion": 10,
-    "generatedAt": "2026-12-30T07:52:29.322Z",
+    "manifestVersion": 11,
+    "generatedAt": "2026-12-31T22:53:43.171Z",
     "updateNotes": [
       {
-        "id": "gn_02",
-        "version": "1.1.157",
-        "publishedAt": "2026-12-19T23:27:31.590Z",
-        "title_tr": "+.#32cd32+Güncelleme Notları+.white+",
-        "content_tr": "Yeni:\n- Logo ve Yükleme ekranı değişti. Artık daha etkili ve anlaşılır duruyor.\nYeni:\n- Promosyon kodu yeni sisteme uyarlandı.\nYeni:\n- Hızlı buton menüsü aktif edildi. Taşı, Anahtarlık, Düzenle butonları artık tek sayfadan, ek menüye ihtiyaç duymadan kullanılabiliyor.",
-        "title_en": "Update Notes",
+        "id": "gn_01",
+        "version": "1.2.0",
+        "publishedAt": "2026-12-31T22:53:43.171Z",
+        "title_tr": "v1.2.0 Güncelleme Notları",
+        "content_tr": "Herkese merhabalar. Harika güncelleme haberlerim var.\n- Tüm efsunlar baştan sona revize edildi. Artık daha oturaklı ve düzgün çalışıyorlar. Bazılarının özellikleri ve etki şekilleri değişti.\n- Tüm Silah Ustalığı sistemi baştan sona yenilendi. Artık yeni silah ustalığı yeteneklerinizi öğrenebilir ve savaşa daha etkileyici ve taktiksel katılabilirsiniz.\n- Arayüz değişiklikleri yapıldı (Yapılmaya devam edecek)\n- Çok sayıda hata ve bug düzeltmeleri gerçekleştirildi.\n- \"Düzenle\" butonu (Otomatik aktifken) artık envanter ile ilgili daha fazla işlemde tetiklenebiliyor.\nBurada sayamadığım veya hatırlayamadığım çok sayıda düzenleme ve güncelleme var. Bilgileri kısa zamanda öğreneceksiniz.",
         "active": true
       }
     ],
@@ -76,5 +75,5 @@
       }
     ]
   },
-  "signature": "PXQTL6fYLCAW5G/wcv+rO0barVcReVut/5cSQFeRvCb8oUYXKBKb+8Sr+Q27Krna5XCcaGD+SuKpFWHSf3Dk0w=="
+  "signature": "JdxeZiaNCpFUYj5bk6nTD19LqJeXXPs07zvWhZVXkQ1bT+R5dvBSs32G2XwEYfpZYxhp1uuzrS1C1Hm6VOerdQ=="
 }
